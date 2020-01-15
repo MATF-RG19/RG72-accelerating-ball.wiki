@@ -1,1 +1,1 @@
-Welcome to the RG72-accelerating-ball wiki!
+Ovde cete pronaci sve izvestaje tokom svake nedelje rada igre.
